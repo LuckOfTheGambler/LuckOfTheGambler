@@ -19,7 +19,7 @@ $${\color{limegreen}Introductions}$$
  
 - A.K.A. $${\color{cyan}Sora}$$, $${\color{lightblue}Seira}$$ or $${\color{yellow}Pudding}$$
 - Pronouns: $${\color{pink}She/Her}$$, $${\color{orangered}They/Them}$$
-- Age: 22 y.o.
+- Age: 23 y.o.
 - Birthday: 11/10 (mm/dd)
 
 Extras or RBYIs???
